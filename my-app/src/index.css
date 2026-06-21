@@ -2,70 +2,151 @@ body{
     background-color: rgb(82, 81, 81);
 }
 .to-do-list{
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    margin-top: 100px;
+    margin-top: 3rem;
 }
-h1{
-    font-size:100px ;
-    color: rgb(0, 255, 0)
+.to-do-list > div {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
 }
-h1:hover{
-    font-size: 120px;
-    cursor: pointer;
+
+.to-do-list input {
+    flex: 1;
+    min-width: 100px;
+    padding: 10px 14px;
+    border: 1.5px solid #dde1e7;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1a1a2e;
+    background: #f8f9fb;
+    transition: border-color 0.2s;
+    outline: none;
 }
+
+.to-do-list input:focus {
+    border-color: #5eff00;
+    background: #2e2e2e28;
+}
+    
+
 button{
-    font-size: ;
+    font-size: 14px;
     font-weight: bold;
     padding: 10px 20px;
     color: rgb(47, 245, 40);
-    border-radius: 5px;
+    border: none;
+    border-radius: 10px;
     cursor: pointer;
     transition: background-color 0.5s ease;
+    transition: 1s;
 }
 .add-button{
     background-color: rgb(165, 165, 165);
+    transition: all 0.3s ease;
 }
 .add-button:hover{
-    background-color: rgb(46, 46, 46);
+    background-color: rgb(55, 231, 11);
+    transform: scale(1.2);
+    transition: .1s;
+    text-shadow: 3px 5px 12px solid rgba(255, 255, 255, 0);
+    color: #f8f9fb;
+    
+    
+    
 }
 .delete-button{
     background-color: rgb(102, 102, 102);
+    margin-right: 10px;
+    transition:all 0.3s ease;
 }
 .delete-button:hover{
-    background-color: rgb(104, 0, 0);
+    background-color: rgb(0, 0, 0);
+    transform: scale(1.2);
 }
 .move-button{
     background-color: rgb(173, 173, 173);
+    transition:all 0.3s ease;
 }
 .move-button:hover{
-    background-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.411);
+    transform: scale(1.2);
 }
 input[type="text"]{
     font-size:19px;
+    font-weight: lighter;
     padding: 1;
-    border: 1px solid black;
+    border: non;
     border-radius: 5px;
-    color: rgb(0, 0, 0);
-    background-color: rgb(63, 62, 62);
+    color: rgb(255, 255, 255);
+    background-color: rgba(62, 63, 62, 0.185);
+    transition: all 0.3s ease ;
 
 }
+input[type="text"]:hover{
+    background-color: #34d13c;
+    transform: scale(1.05);
+    
+    
+}
 ol{
-    padding: 0;
+    padding: 50px;
 }
 li{
-    font-size: ;
+    font-size: 20px ;
     font-weight: lighter;
-    font-style: italic;
     color: #fafafa;
-    padding: ;
+    padding: 20px;
     background-color: rgba(85, 85, 85, 0.329);
-    margin: 1px;
+    margin: 10px;
     border: 1px solid rgb(156, 150, 150);
-    border-radius: 5px;
+    border-radius: 10px;
     display: flex;
     align-items: center;
+    transition:all 0.3s ease;
+}
+li:hover{
+    border-color: #34d13c;
+    font-size: 30px;
+    transition: 1,5s;
+    transform: scale(1.05);
+
 }
 .text{
     flex: 1;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    font-size: 90px;
+}
+.item{
+    color: #34d13c;
+    transition: all 1s ease;
+    
+
+}
+.item:hover{
+    font-size: 40px;
+    cursor: pointer;
+    transform: rotate(45deg);
+    transition: 0.1s ;
+    
+}
+.p{
+    display: flex;
+    justify-content: center;
+    color:#000000
+}
+.pitem{
+
+    transition: all 0.3s ease;
+}
+.pitem:hover{
+    cursor: pointer;
+    font-size: 19px;
+    transform: scale(1.9);
+    color: #34d13c;
+    
 }

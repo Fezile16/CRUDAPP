@@ -1,10 +1,8 @@
 import React,{ useState } from "react"
-import './style.css'
-import style from './header.moduls,css'
 
 function Services(){
 
-    const [tasks, setTasks] = useState([""]); 
+    const [tasks, setTasks] = useState([""]);
     const [newTask, setNewTask] = useState("");
     const [newPrice, setNewPrice] = useState("");
     const [newId, setNewId] = useState("");
@@ -65,7 +63,22 @@ function Services(){
 
     return(<div className="to-do-list">
 
-        <h1 style={{color : "red", backgroundColor: "blue"}}>Services</h1>
+         <div className="title">
+            <div className="item">s</div>
+            <div className="item">e</div>
+            <div className="item">r</div>
+            <div className="item">v</div>
+            <div className="item">i</div>
+            <div className="item">c</div>
+            <div className="item">e</div>
+            <div className="item">s</div>
+          </div>
+          
+          <div className="p">
+         <div className="pitem">Marnage</div> 
+          <div className="pitem">your</div> 
+          <div className="pitem">Services</div>
+          </div>
         
 
         <div>
